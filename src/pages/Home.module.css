@@ -1,0 +1,20 @@
+.banner {
+  width: 100%;
+  aspect-ratio: 1225/312;
+  background-image: url("/src/assets/images/portfolio_banner.JPG");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  color: white;
+  font-size: 3rem;
+}
+
+.subtitle {
+  color: white;
+}
