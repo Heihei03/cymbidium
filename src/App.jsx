@@ -1,7 +1,12 @@
-import "./App.module.css";
+import Home from "./pages/Home";
+import styles from "./App.module.css";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <Home />
+    </>
+  );
 }
 
 export default App;
