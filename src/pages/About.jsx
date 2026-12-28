@@ -1,5 +1,9 @@
 import styles from "./About.module.css";
 
 export default function About() {
-  return <>first</>;
+  return (
+    <>
+      <p>About</p>
+    </>
+  );
 }
