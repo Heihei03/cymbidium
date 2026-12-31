@@ -6,6 +6,7 @@ import Home from "./pages/Home.jsx";
 import About from "./pages/About.jsx";
 import Contact from "./pages/Contact.jsx";
 import Projects from "./pages/Projects.jsx";
+import ProjectsHome from "./pages/ProjectsHome.jsx";
 import OfRedAndWhite from "./projects/of red and white/OfRedAndWhite.jsx";
 import TuiMuchDrama from "./projects/tui much drama/TuiMuchDrama.jsx";
 import BeyondJadeAndAether from "./projects/beyond jade and aether/BeyondJadeAndAether.jsx";
@@ -33,6 +34,10 @@ const router = createBrowserRouter([
         path: "projects",
         Component: Projects,
         children: [
+          {
+            index: true,
+            Component: ProjectsHome,
+          },
           {
             path: "of-red-and-white",
             Component: OfRedAndWhite,
