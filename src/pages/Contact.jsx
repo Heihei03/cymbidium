@@ -98,7 +98,7 @@ export default function Contact() {
           {sending ? "Sending..." : "Send"}
         </button>
 
-        {status && <p>{status}</p>}
+        {status && <p className={styles.status}>{status}</p>}
       </form>
       <div className={styles.links}>
         <a href="mailto:ac.vienna06@gmail.com" className={styles.iconButton}>

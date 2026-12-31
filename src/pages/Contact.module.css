@@ -45,6 +45,12 @@
   color: #4a3b4c;
 }
 
+.status {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.15em;
+}
+
 .links {
   display: flex;
   flex-direction: column;
