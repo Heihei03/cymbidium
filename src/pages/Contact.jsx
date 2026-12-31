@@ -1,4 +1,5 @@
 import styles from "./Contact.module.css";
+import LinkedInIcon from "@mui/icons-material/LinkedIn";
 
 export default function Contact() {
   return (
@@ -8,6 +9,7 @@ export default function Contact() {
         <input type="email" placeholder="Your Email" />
         <textarea placeholder="Your Message"></textarea>
         <button type="submit">Send</button>
+        <LinkedInIcon className={styles.linkedinIcon} />
       </form>
     </>
   );
