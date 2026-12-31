@@ -1,4 +1,5 @@
 import styles from "./Contact.module.css";
+import EmailIcon from "@mui/icons-material/Email";
 import InstagramIcon from "@mui/icons-material/Instagram";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
 
@@ -12,6 +13,10 @@ export default function Contact() {
         <button type="submit">Send</button>
       </form>
       <div className={styles.links}>
+        <a href="mailto:ac.veinna06@gmail.com" className={styles.iconButton}>
+          <EmailIcon />
+          <span className={styles.iconLabel}>ac.veinna06@gmail.com</span>
+        </a>
         <a
           href="https://www.instagram.com/adelly._collective/"
           target="_blank"
