@@ -7,10 +7,18 @@ export default function Contact() {
   return (
     <>
       <form className={styles.contactForm}>
-        <input type="text" placeholder="Your Name" />
-        <input type="email" placeholder="Your Email" />
-        <textarea placeholder="Your Message"></textarea>
-        <button type="submit">Send</button>
+        <div className={styles.formRow}>
+          <input type="text" placeholder="Name" className={styles.input} />
+          <input type="email" placeholder="Email" className={styles.input} />
+        </div>
+        <input type="tel" placeholder="Phone" className={styles.input} />
+        <textarea
+          placeholder="Message"
+          className={styles.input + " " + styles.textarea}
+        ></textarea>
+        <button type="submit" className={styles.submitButton}>
+          Send
+        </button>
       </form>
       <div className={styles.links}>
         <a href="mailto:ac.vienna06@gmail.com" className={styles.iconButton}>
