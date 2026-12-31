@@ -3,10 +3,44 @@
   flex-direction: column;
 }
 
+.links {
+  display: flex;
+  flex-direction: column;
+}
+
+.iconButton {
+  width: 200px;
+  padding: 8px 20px;
+  border-radius: 24px;
+  margin: 5px;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #231f20;
+  background-color: #eae5df;
+}
+
+.iconButton:hover {
+  background-color: #d8cee0;
+  color: #4a3b4c;
+}
+
 .iconButton :global(.MuiSvgIcon-root) {
   color: #231f20;
 }
 
 .iconButton:hover :global(.MuiSvgIcon-root) {
+  color: #4a3b4c;
+}
+
+.iconLabel {
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #231f20;
+}
+
+.iconLabel:hover {
   color: #4a3b4c;
 }
