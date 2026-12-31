@@ -1,0 +1,20 @@
+.title {
+  font-family: "Libre Baskerville", serif;
+  font-size: 24px;
+  letter-spacing: 0.2em;
+  color: #231f20;
+}
+
+.projectTitle {
+  font-family: "Libre Baskerville", serif;
+  font-size: 20px;
+  letter-spacing: 0.12em;
+  color: #231f20;
+}
+
+.projectDescription {
+  font-family: "Inter", serif;
+  font-size: 12.5px;
+  letter-spacing: 0.16em;
+  color: #231f20;
+}
