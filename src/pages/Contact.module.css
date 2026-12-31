@@ -41,6 +41,7 @@
   color: #231f20;
 }
 
-.iconLabel:hover {
+.iconButton:hover .iconLabel {
   color: #4a3b4c;
+  text-decoration: underline;
 }
