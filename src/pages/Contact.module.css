@@ -2,3 +2,11 @@
   display: flex;
   flex-direction: column;
 }
+
+.iconButton :global(.MuiSvgIcon-root) {
+  color: #231f20;
+}
+
+.iconButton:hover :global(.MuiSvgIcon-root) {
+  color: #4a3b4c;
+}
