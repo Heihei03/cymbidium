@@ -1,4 +1,6 @@
 .contactForm {
+  width: 70%;
+  justify-self: center;
   display: flex;
   flex-direction: column;
 }
@@ -27,6 +29,7 @@
 }
 
 .iconButton :global(.MuiSvgIcon-root) {
+  font-size: 30px;
   color: #231f20;
 }
 
