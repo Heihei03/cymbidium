@@ -1,12 +1,30 @@
 .navbar {
-  background-color: #eee;
-}
-
-.navList {
+  height: 60px;
   display: flex;
   justify-content: space-around;
   align-items: center;
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+.navLink {
+  height: 100%;
+  width: 100%;
+  background-color: #f8f6f2;
+  font-family: "Inter", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #231f20;
+}
+
+.navLink:hover {
+  background-color: #d8cee0;
+  color: #4a3b4c;
 }
