@@ -13,9 +13,9 @@ export default function Contact() {
         <button type="submit">Send</button>
       </form>
       <div className={styles.links}>
-        <a href="mailto:ac.veinna06@gmail.com" className={styles.iconButton}>
+        <a href="mailto:ac.vienna06@gmail.com" className={styles.iconButton}>
           <EmailIcon />
-          <span className={styles.iconLabel}>ac.veinna06@gmail.com</span>
+          <span className={styles.iconLabel}>ac.vienna06@gmail.com</span>
         </a>
         <a
           href="https://www.instagram.com/adelly._collective/"
