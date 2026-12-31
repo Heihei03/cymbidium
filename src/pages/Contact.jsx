@@ -40,12 +40,6 @@ export default function Contact() {
       });
 
       setStatus("Email sent successfully!");
-      setFormData({
-        name: "",
-        email: "",
-        phone: "",
-        message: "",
-      });
     } catch (error) {
       console.error("Email failed:", error);
 
